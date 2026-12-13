@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ropes & Ladders Board Creator — Kindergarten</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Ropes &amp; Ladders Board Creator</h1>
+    <p>Personalized 40 × 30 cm boards for kindergartens</p>
+  </header>
+
+  <div id="app">
+    <aside id="sidebar">
+      <section id="design-selector">
+        <h2>Board Design</h2>
+        <div id="design-list"></div>
+      </section>
+
+      <section id="photo-tray">
+        <h2>Photos <span id="photo-count">(0 / 35)</span></h2>
+        <input type="file" id="photo-upload" multiple accept="image/*">
+        <div id="photo-list"></div>
+        <button id="auto-distribute">Auto Distribute</button>
+        <button id="shuffle">Shuffle</button>
+      </section>
+
+      <section id="text-tool">
+        <h2>Text</h2>
+        <button id="add-text">Add Text</button>
+        <div id="text-controls" class="hidden"></div>
+      </section>
+
+      <section id="export-controls">
+        <h2>Export</h2>
+        <label>DPI:
+          <select id="dpi-select">
+            <option value="150">150</option>
+            <option value="200">200</option>
+            <option value="300" selected>300</option>
+          </select>
+        </label>
+        <button id="export-png">Export PNG</button>
+        <button id="export-jpg">Export JPG</button>
+        <button id="export-pdf">Export PDF</button>
+        <button id="save-project">Save Project</button>
+        <button id="load-project">Load Project</button>
+        <input type="file" id="project-import" accept=".json" class="hidden">
+      </section>
+    </aside>
+
+    <main id="editor">
+      <div id="board-container">
+        <canvas id="board-canvas"></canvas>
+        <div id="overlay"></div>
+      </div>
+      <div id="status"></div>
+    </main>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
