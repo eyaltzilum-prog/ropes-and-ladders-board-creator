@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Nunito";
+  src: url("/fonts/nunito-700.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Nunito";
+  src: url("/fonts/nunito-800.woff") format("woff");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Sans Hebrew";
+  src: url("/fonts/noto-hebrew-700.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0590-05FF, U+FB1D-FB4F, U+200F, U+2066-2069;
+}
+@font-face {
+  font-family: "Noto Sans Hebrew";
+  src: url("/fonts/nunito-700.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-024F, U+2000-206F, U+20AC, U+2122;
+}
+@font-face {
+  font-family: "Noto Sans Hebrew";
+  src: url("/fonts/noto-hebrew-800.woff") format("woff");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0590-05FF, U+FB1D-FB4F, U+200F, U+2066-2069;
+}
+@font-face {
+  font-family: "Noto Sans Hebrew";
+  src: url("/fonts/nunito-800.woff") format("woff");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-024F, U+2000-206F, U+20AC, U+2122;
+}
+
+@theme {
+  --color-ink: #1b2440;
+  --color-ink-soft: #4e5b7c;
+  --color-paper: #f4efe6;
+  --color-paper-2: #fffaf3;
+  --color-line: #e3d5c4;
+  --color-coral: #d4533e;
+  --color-coral-ink: #fff8f6;
+  --color-sea: #1f7a72;
+  --color-gold: #a56b1f;
+  --font-sans: "Nunito", "Noto Sans Hebrew", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+  }
+  body {
+    margin: 0;
+    background: var(--color-paper);
+    color: var(--color-ink);
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+}
